@@ -302,8 +302,9 @@ def write_js(path, docs):
 def main():
     resolver = LinkResolver(load_topic_ids())
     discipline_dirs = sorted(p for p in DISCIPLINES_DIR.iterdir() if p.is_dir() and re.match(r"^\d{2}-", p.name))
-    if len(discipline_dirs) != 11:
-        raise BuildError(f"expected 11 disciplines, found {len(discipline_dirs)}")
+    expected = len(list(DATA_DIR.glob("d[0-9][0-9].js")))
+    if len(discipline_dirs) != expected:
+        raise BuildError(f"expected {expected} disciplines (one per data/dNN.js), found {len(discipline_dirs)}")
     for folder in discipline_dirs:
         disc = folder.name[:2]
         docs = [

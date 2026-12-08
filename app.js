@@ -48,7 +48,7 @@ DISCIPLINES.forEach(d => {
 const DOC_META = {
   priorities: { label: "O que vale estudar", hash: "vale", icon: "flag", blurb: "O que implementar, o que ler por alto e o que pular nesta disciplina." },
   exam: { label: "Prova comentada", hash: "prova", icon: "file", blurb: "Questões resolvidas passo a passo, com o erro de cada alternativa." },
-  roadmap: { label: "Trilha: o que vale estudar", hash: "trilha", icon: "map", blurb: "O que implementar primeiro, o que ler por alto e o que pular, cruzando as 11 disciplinas." }
+  roadmap: { label: "Trilha: o que vale estudar", hash: "trilha", icon: "map", blurb: "O que implementar primeiro, o que ler por alto e o que pular, cruzando as 12 disciplinas." }
 };
 
 function discOf(num) { return DISCIPLINES.find(d => d.disc.num === num); }
@@ -210,7 +210,7 @@ function describeRoute(key) {
     const kind = docMatch[1] === "vale" ? "priorities" : "exam";
     return { href: "#" + key, title: DOC_META[kind].label, sub: `Disciplina ${docMatch[2]} · ${discOf(docMatch[2]).disc.titulo}`, disc: docMatch[2] };
   }
-  if (key === "trilha") return { href: "#trilha", title: DOC_META.roadmap.label, sub: "Cruzando as 11 disciplinas", disc: null };
+  if (key === "trilha") return { href: "#trilha", title: DOC_META.roadmap.label, sub: "Cruzando as 12 disciplinas", disc: null };
   return null;
 }
 
@@ -561,7 +561,7 @@ function renderDoc(kind, num) {
   content.innerHTML = `<article class="page page--article"${hueStyle(num)}>
     ${breadcrumb(crumbs)}
     <header class="page-head">
-      <p class="eyebrow">${num ? `Disciplina ${num} · ${d.disc.titulo}` : "Cruzando as 11 disciplinas"}</p>
+      <p class="eyebrow">${num ? `Disciplina ${num} · ${d.disc.titulo}` : "Cruzando as 12 disciplinas"}</p>
       <h1 class="page-title">${meta.label}</h1>
       <div class="page-meta">${tocButton()}</div>
     </header>
@@ -942,7 +942,7 @@ function appendDocHeadings(list) {
 function buildSearchIndex() {
   const list = [];
   addEntry(list, { group: "Páginas", icon: "home", title: "Início", sub: SITE_NAME, hash: "", extra: "home central" });
-  addEntry(list, { group: "Páginas", icon: "map", title: DOC_META.roadmap.label, sub: "Cruzando as 11 disciplinas", hash: "trilha", extra: "trilha roadmap" });
+  addEntry(list, { group: "Páginas", icon: "map", title: DOC_META.roadmap.label, sub: "Cruzando as 12 disciplinas", hash: "trilha", extra: "trilha roadmap" });
   addEntry(list, { group: "Páginas", icon: "wrench", title: "Na prática", sub: `${PRACTICE_ITEMS.length} técnicas aplicadas`, hash: "pratica", extra: "pratica tecnicas" });
   DISCIPLINES.forEach(d => addEntry(list, {
     group: "Disciplinas", icon: "book", title: `${d.disc.num} · ${plainText(d.disc.titulo)}`, sub: d.disc.autor,
@@ -961,7 +961,7 @@ function buildSearchIndex() {
   }));
   allDocRefs().forEach(({ kind, disc }) => addEntry(list, {
     group: "Provas e análises", icon: DOC_META[kind].icon, title: docEntryTitle(kind, disc),
-    sub: disc ? discOf(disc).disc.titulo : "Cruzando as 11 disciplinas", hash: docHash(kind, disc),
+    sub: disc ? discOf(disc).disc.titulo : "Cruzando as 12 disciplinas", hash: docHash(kind, disc),
     extra: kind === "exam" ? "prova questoes respostas" : "vale estudar prioridades analise"
   }));
   appendDocHeadings(list);
