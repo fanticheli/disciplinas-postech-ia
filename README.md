@@ -22,6 +22,7 @@ Cada assunto é explicado em camadas: **o que é · como funciona · como se apl
 | 09 | Processamento de Dados e Fine-Tuning de Modelos | José Ahirton Batista Lopes Filho | ✅ Completa |
 | 10 | Segurança e Governança em IA | Jéssica da Silva Costa | ✅ Completa |
 | 11 | Projeto Integrador (Capstone Project) | Álvaro Camillo Neto | ✅ Completa |
+| 12 | 4ª Revolução Industrial e Tecnologias Emergentes | Luís Otávio Toledo Perin | ✅ Guia completo (prova pendente) |
 
 ---
 
@@ -42,6 +43,7 @@ O código das aulas **não está neste repositório**: os guias apontam direto p
 | 09 · Processamento de dados e fine-tuning | [modulo09-processamento-de-dados-e-fine-tuning-de-modelos](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada/tree/main/modulo09-processamento-de-dados-e-fine-tuning-de-modelos) |
 | 10 · Segurança e governança em IA | [modulo10-seguranca-governanca-ia](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada/tree/main/modulo10-seguranca-governanca-ia) |
 | 11 · Projeto integrador (Capstone) | [capstone-project-ai-researcher](https://github.com/unipds-engenharia-de-ia-aplicada/capstone-project-ai-researcher) (projeto completo) e [ai-researcher-seed](https://github.com/unipds-engenharia-de-ia-aplicada/ai-researcher-seed) (ponto de partida do aluno) |
+| 12 · 4ª Revolução Industrial e tecnologias emergentes | Sem repositório: disciplina teórica, com slides e podcast em `material/` |
 
 Repositório oficial das disciplinas 01 a 10: [engenharia-de-software-com-ia-aplicada](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada), que também traz as [lives](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada/tree/main/lives) e as [skills](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada/tree/main/skills).
 
@@ -70,11 +72,11 @@ Repositório oficial das disciplinas 01 a 10: [engenharia-de-software-com-ia-apl
 ```
 
 Cada tópico junta a **teoria da apostila** com o **estudo do código** do [repositório oficial](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada)
-(seção 💻 *No código do repo*: fluxo, como rodar, template vs z e armadilhas). Todas as disciplinas (01 a 11) seguem a mesma estrutura.
+(seção 💻 *No código do repo*: fluxo, como rodar, template vs z e armadilhas). Todas as disciplinas (01 a 12) seguem a mesma estrutura; nas teóricas sem repositório (como a 12), a seção final de cada tópico é 💻 *No curso*.
 
 ## 🧭 Por onde começar
 
-- [Trilha: o que vale estudar](disciplinas/study-roadmap.md): resumo das 11 disciplinas, o que implementar agora, o que aprofundar e o que pode ficar no superficial.
+- [Trilha: o que vale estudar](disciplinas/study-roadmap.md): resumo das 12 disciplinas, o que implementar agora, o que aprofundar e o que pode ficar no superficial.
 - Em cada disciplina: `projeto-de-leitura/study-priorities.md` (o que vale o seu tempo) e `exam-answers.md` (prova comentada, com onde estudar cada assunto).
 
 ## 🎯 Como estudar
